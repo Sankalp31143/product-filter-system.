@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Filter System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Filter Section -->
+    <div class="filters">
+      <h2>Filters</h2>
+      <!-- Category Filter -->
+      <div class="filter-group">
+        <label>Category:</label>
+        <div class="category-options">
+          <label class="category-option">
+            <input type="checkbox" value="Electronics"> Electronics
+          </label>
+          <label class="category-option">
+            <input type="checkbox" value="Clothing"> Clothing
+          </label>
+          <label class="category-option">
+            <input type="checkbox" value="Books"> Books
+          </label>
+        </div>
+      </div>
+      <!-- Price Range Filter -->
+      <div class="filter-group">
+        <label>Price Range:</label>
+        <div class="price-range">
+          <span id="min-price-display">$0</span>
+          <input type="number" id="max-price-input" placeholder="Max Price" value="2000">
+          <span id="max-price-display">$2000</span>
+        </div>
+      </div>
+      <!-- Stock Availability -->
+      <div class="filter-group">
+        <label>
+          <input type="checkbox" id="in-stock"> In Stock Only
+        </label>
+      </div>
+      <!-- Sorting Option -->
+      <div class="filter-group">
+        <label>Sort By:</label>
+        <select id="sort-by">
+          <option value="default">Default</option>
+          <option value="price-low-to-high">Price: Low to High</option>
+          <option value="price-high-to-low">Price: High to Low</option>
+        </select>
+      </div>
+      <!-- Clear Filters Button -->
+      <button id="clear-filters">Clear Filters</button>
+    </div>
+
+    <!-- Product List -->
+    <div class="product-list" id="product-list">
+      <!-- Products will be dynamically inserted here -->
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
